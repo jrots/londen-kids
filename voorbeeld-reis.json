@@ -1,0 +1,14 @@
+{
+ "app": "londen-kids",
+ "v": 1,
+ "start": "2027-12-18",
+ "kids": [
+  { "id": "noor", "n": "Noor", "ic": "lion2", "c": "#e07b12" },
+  { "id": "bas", "n": "Bas", "ic": "bunny", "c": "#d6458a", "easy": true, "auto": true }
+ ],
+ "places": {
+  "home": { "t": "15:00", "en": "Voorbeeldstraat 1, Londen", "lat": 51.5136, "lon": -0.1586, "par": "Inchecken vanaf 15:00. Sleutel zit in het kastje naast de deur." },
+  "shuttle1": { "t": "10:00", "par": "Check-in sluit een uur voor vertrek." }
+ },
+ "tips": ["Vergeet de oplader niet!"]
+}
